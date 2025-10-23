@@ -26,6 +26,7 @@ public class StudentController {
     @GetMapping
     public List<Student> getAll() {
         return service.getAll();
+
     }
 
     @DeleteMapping("/{id}")
