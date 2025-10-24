@@ -27,11 +27,13 @@ public class StudentController {
     public List<Student> getAll() {
         return service.getAll();
 
+
     }
 
     @DeleteMapping("/{id}")
     public void delete(@PathVariable String id) {
         service.delete(id);
+
     }
 
 
